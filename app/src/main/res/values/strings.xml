@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">OmniDock</string>
+    <string name="accessibility_service_description">Allows OmniDock to toggle native Android Split Screen when launching your saved app pairs.</string>
+</resources>

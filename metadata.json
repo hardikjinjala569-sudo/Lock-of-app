@@ -1,0 +1,6 @@
+{
+  "name": "OmniDock",
+  "description": "All-in-one App Lock, Edge Sidebar, Split Screen, and Floating Window multitasking hub for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
